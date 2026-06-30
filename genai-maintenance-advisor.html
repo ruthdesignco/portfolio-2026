@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GenAI Maintenance Advisor - Tyler Burton</title>
+    <meta
+      name="description"
+      content="A case study for GenAI Maintenance Advisor, a generative AI chatbot for mining maintenance workflows."
+    />
+    <link rel="stylesheet" href="styles.css?v=3" />
+  </head>
+  <body>
+    <main class="case-page" aria-label="GenAI Maintenance Advisor case study">
+      <header class="case-hero">
+        <a class="back-link" href="index.html#work">Back to work</a>
+        <p class="case-kicker">Research - UX/UI Design - Journey Mapping</p>
+        <h1>GenAI Maintenance Advisor</h1>
+        <p>
+          A GenAI maintenance chatbot powered by real client data, designed to help mine
+          maintenance workers diagnose problems, outline procedures, identify tools and parts,
+          surface safety hazards, and communicate more effectively across the repair workflow.
+        </p>
+      </header>
+
+      <figure class="case-figure hero-figure">
+        <img
+          src="assets/work/genai-maintenance-advisor.png"
+          alt="GenAI Maintenance Advisor laptop interface mockup"
+        />
+      </figure>
+
+      <section class="case-section case-summary" aria-label="Project summary">
+        <div>
+          <h2>Role</h2>
+          <p>Design lead, research, ideation workshop facilitation, UX/UI design, prototyping.</p>
+        </div>
+        <div>
+          <h2>Team</h2>
+          <p>Responsible partner, engagement manager, 4 data scientists, and 2 developers.</p>
+        </div>
+        <div>
+          <h2>Duration</h2>
+          <p>5 weeks</p>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <p class="case-kicker">Project Context</p>
+        <h2>Designing a maintenance assistant around real operational needs</h2>
+        <p>
+          The initial requirements were broad and practical: help diagnose a problem, outline a
+          maintenance procedure, identify and order necessary tools and parts, identify potential
+          safety hazards, facilitate communication with shift supervisors, update maintenance logs
+          and reports, and interpret pictures of maintenance issues.
+        </p>
+        <p>
+          I created an early journey map from client conversations to make the assistant tangible:
+          a mechanic brings a broken haul truck into the bay, asks about prior checklists, work
+          notes, failure codes, job plans, parts availability, and repair procedures.
+        </p>
+      </section>
+
+      <figure class="case-figure">
+        <img
+          src="assets/case-studies/genai-maintenance/early-journey.jpg"
+          alt="Early journey map for a mechanic using the chatbot"
+        />
+        <figcaption>Early journey map based on initial client conversations.</figcaption>
+      </figure>
+
+      <section class="case-section">
+        <p class="case-kicker">Research Overview</p>
+        <h2>Centering the tool around maintenance workers</h2>
+        <p>
+          The client identified three types of users for the tool: maintenance workers, supervisors,
+          and operations personnel. I aligned the team around a qualitative research approach to
+          uncover the voice of Greg, the maintenance worker and primary user.
+        </p>
+        <p>
+          Round one included 9 qualitative maintenance worker interviews to understand the current
+          mine-site experience. Round two included 6 additional interviews focused on validating
+          and refining the future-state journey map.
+        </p>
+      </section>
+
+      <div class="case-image-grid">
+        <figure class="case-figure">
+          <img
+            src="assets/case-studies/genai-maintenance/opportunity-areas.jpg"
+            alt="Four opportunity areas identified during research"
+          />
+          <figcaption>Opportunity areas: routine maintenance, issue diagnosis, logistics, and image recognition.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img
+            src="assets/case-studies/genai-maintenance/pain-points.jpg"
+            alt="Six maintenance worker pain point themes"
+          />
+          <figcaption>Six pain point themes from the first round of research.</figcaption>
+        </figure>
+      </div>
+
+      <section class="case-section">
+        <p class="case-kicker">Journey Mapping & Ideation</p>
+        <h2>Using journey maps as the bridge between research and concepts</h2>
+        <p>
+          I created a current-state journey map in Miro from research insights and used it as
+          stimulus for ideation. I then facilitated a design thinking session with the McKinsey team,
+          including the engagement manager, data scientists, and developers.
+        </p>
+        <p>
+          Based on research and ideation, I created a future-state journey map showing a typical
+          mine scenario where the AI assistant would support work across the maintenance bay,
+          operations center, mine pit, and warehouse.
+        </p>
+      </section>
+
+      <figure class="case-figure">
+        <img
+          src="assets/case-studies/genai-maintenance/current-state-journey.jpg"
+          alt="Current-state journey map in Miro"
+        />
+        <figcaption>Current-state journey map used as ideation stimulus.</figcaption>
+      </figure>
+
+      <figure class="case-figure">
+        <img
+          src="assets/case-studies/genai-maintenance/future-state-journey.jpg"
+          alt="Future-state journey map for the AI assistant"
+        />
+        <figcaption>Future-state journey map for a typical mining maintenance scenario.</figcaption>
+      </figure>
+
+      <figure class="case-figure">
+        <img
+          src="assets/case-studies/genai-maintenance/swimlanes.jpg"
+          alt="Future-state journey swimlanes"
+        />
+        <figcaption>
+          The journey used swimlanes for locations, concepts, and pain points across the timeline.
+        </figcaption>
+      </figure>
+
+      <section class="case-section">
+        <p class="case-kicker">Design & Prototyping</p>
+        <h2>Designing across tablet, mobile, and desktop use cases</h2>
+        <p>
+          Maintenance workers and supervisors would primarily use the tool on tablet and mobile,
+          while operations personnel would use it on desktop. The prototype brought those needs
+          together in a task-centered dashboard, documents section, admin settings, and AI chat
+          interface leveraging the ChatGPT API.
+        </p>
+        <p>
+          Core features included Spanish language support, suggested prompts, chat history, chat
+          transcript export, image recognition, inline safety guidelines, and inline work orders.
+        </p>
+      </section>
+
+      <div class="case-image-grid">
+        <figure class="case-figure">
+          <img
+            src="assets/case-studies/genai-maintenance/device-strategy.jpg"
+            alt="Device strategy showing tablet, mobile, and desktop contexts"
+          />
+          <figcaption>Device strategy across maintenance workers, supervisors, and operations personnel.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img
+            src="assets/case-studies/genai-maintenance/prototype-features.jpg"
+            alt="Prototype feature list"
+          />
+          <figcaption>Prototype feature set presented to the client board of directors.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="case-figure">
+        <img
+          src="assets/case-studies/genai-maintenance/prototype-ui.jpg"
+          alt="GenAI Maintenance Advisor prototype UI"
+        />
+        <figcaption>Functional prototype UI for the GenAI Maintenance Advisor.</figcaption>
+      </figure>
+
+      <section class="case-section">
+        <p class="case-kicker">Impact</p>
+        <h2>Approved for development after board presentation</h2>
+        <p>
+          The prototype was presented to the client board of directors and approved to be developed
+          in fall 2023. Success criteria included task success rate, issue diagnosis, access to
+          accurate documentation, image recognition, monthly maintenance issue comparisons, and
+          faster onboarding for new maintenance employees.
+        </p>
+      </section>
+
+      <figure class="case-figure">
+        <img
+          src="assets/case-studies/genai-maintenance/impact.jpg"
+          alt="Impact and success criteria slide"
+        />
+        <figcaption>Success criteria and product approval for development.</figcaption>
+      </figure>
+    </main>
+  </body>
+</html>
